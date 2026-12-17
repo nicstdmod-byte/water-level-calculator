@@ -1,0 +1,10 @@
+{
+  "name": "Remotix offset adjustment",
+  "short_name": "Remotix offset",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e9eef0",
+  "theme_color": "#14252b",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}
